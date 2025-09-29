@@ -1,0 +1,444 @@
+
+        :root {
+            --primary: #4a6bff;
+            --secondary: #f8f9fa;
+            --success: #28a745;
+            --text: #333;
+            --light-gray: #f1f1f1;
+            --border: #e0e0e0;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+        
+        body {
+            background-color: #f5f7ff;
+            color: var(--text);
+            line-height: 1.6;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        
+        
+        header {
+            background: white;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            padding: 15px 0;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+        
+        .header-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .logo {
+            display: flex;
+            align-items: center;
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--primary);
+        }
+        
+        .logo i {
+            margin-right: 10px;
+            font-size: 1.8rem;
+        }
+        
+        nav ul {
+            display: flex;
+            list-style: none;
+        }
+        
+        nav ul li a {
+            text-decoration: none;
+            color: var(--text);
+            padding: 8px 15px;
+            border-radius: 5px;
+            transition: all 0.3s ease;
+        }
+        
+        nav ul li a:hover, nav ul li a.active {
+            background: var(--primary);
+            color: white;
+        }
+        
+       
+        .ticket-section {
+            padding: 40px 0;
+        }
+        
+        .ticket-section h1 {
+            text-align: center;
+            margin-bottom: 30px;
+            color: var(--primary);
+        }
+        
+        .ticket {
+            background: white;
+            border-radius: 15px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+            overflow: hidden;
+            max-width: 800px;
+            margin: 0 auto 30px;
+        }
+        
+        .ticket-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px;
+            border-bottom: 1px solid var(--border);
+            background: linear-gradient(135deg, #4a6bff, #6a5acd);
+            color: white;
+        }
+        
+        .bus-company {
+            display: flex;
+            align-items: center;
+        }
+        
+        .bus-logo {
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            margin-right: 15px;
+            object-fit: cover;
+            border: 2px solid white;
+        }
+        
+        .company-info h3 {
+            margin: 0;
+            font-size: 1.2rem;
+        }
+        
+        .company-info p {
+            margin: 5px 0 0;
+            font-size: 0.9rem;
+            opacity: 0.9;
+        }
+        
+        .ticket-status {
+            background: rgb(255, 255, 255);
+            color: var(--success);
+            padding: 5px 15px;
+            border-radius: 20px;
+            font-weight: 500;
+            display: flex;
+            align-items: center;
+            font-size: 0.9rem;
+        }
+        
+        .ticket-status i {
+            margin-right: 5px;
+        }
+        
+       
+        .journey-info {
+            display: flex;
+            justify-content: space-between;
+            padding: 30px;
+            position: relative;
+        }
+        
+        .from, .to {
+            text-align: center;
+            flex: 1;
+        }
+        
+        .from h4, .to h4 {
+            font-size: 1.5rem;
+            color: var(--primary);
+            margin-bottom: 10px;
+        }
+        
+        .time {
+            font-size: 1.8rem;
+            font-weight: 600;
+            color: var(--text);
+        }
+        
+        .date, .station {
+            color: #666;
+            font-size: 0.9rem;
+            margin-top: 5px;
+        }
+        
+        .duration {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            padding: 0 20px;
+            position: relative;
+        }
+        
+        .duration-line {
+            width: 100px;
+            height: 2px;
+            background: #ddd;
+            position: relative;
+            margin: 10px 0;
+        }
+        
+        .duration-line:before, .duration-line:after {
+            content: '';
+            position: absolute;
+            width: 8px;
+            height: 8px;
+            background: var(--primary);
+            border-radius: 50%;
+            top: -3px;
+        }
+        
+        .duration-line:before {
+            left: -4px;
+        }
+        
+        .duration-line:after {
+            right: -4px;
+        }
+        
+        .duration p {
+            color: #666;
+            font-size: 0.9rem;
+            margin-top: 5px;
+        }
+        
+      
+        .passenger-info {
+            display: flex;
+            justify-content: space-between;
+            padding: 20px;
+            background: var(--light-gray);
+            margin: 0 20px 20px;
+            border-radius: 10px;
+        }
+        
+        .passenger, .seat, .pnr {
+            text-align: center;
+        }
+        
+        .passenger h4, .seat h4, .pnr h4 {
+            color: #666;
+            font-size: 0.9rem;
+            margin-bottom: 5px;
+        }
+        
+        .passenger p, .seat p, .pnr p {
+            font-weight: 500;
+        }
+        
+        
+        .ticket-footer {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px;
+            border-top: 1px dashed #ddd;
+        }
+        
+        .price {
+            font-size: 1.2rem;
+        }
+        
+        .price span {
+            color: #666;
+            margin-right: 10px;
+        }
+        
+        .price p {
+            font-weight: 700;
+            color: var(--primary);
+            font-size: 1.5rem;
+            margin-top: 5px;
+        }
+        
+        .btn {
+            padding: 10px 20px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-weight: 500;
+            display: inline-flex;
+            align-items: center;
+            transition: all 0.3s ease;
+        }
+        
+        .btn i {
+            margin-right: 8px;
+        }
+        
+        .print-btn {
+            background: var(--primary);
+            color: white;
+            margin-right: 10px;
+        }
+        
+        .print-btn:hover {
+            background: #414e8a;
+        }
+        
+        .download-btn {
+            background: #28a745;
+            color: white;
+        }
+        
+        .download-btn:hover {
+            background: #265830;
+        }
+        
+       
+        .ticket-barcode {
+            text-align: center;
+            padding: 20px;
+            background: #f8f9fa;
+            border-top: 1px dashed #ddd;
+        }
+        
+        .ticket-barcode img {
+            max-width: 200px;
+            height: auto;
+            margin-bottom: 10px;
+        }
+        
+        .ticket-barcode p {
+            font-family: monospace;
+            letter-spacing: 2px;
+            color: #666;
+        }
+        
+        
+        .ticket-actions {
+            text-align: center;
+            margin-top: 30px;
+        }
+        
+        .back-btn {
+            background: #6c757d;
+            color: white;
+            padding: 12px 25px;
+        }
+        
+        .back-btn:hover {
+            background: #5a6268;
+        }
+        
+       
+        footer {
+            background: #2c3e50;
+            color: white;
+            padding: 50px 0 20px;
+            margin-top: 50px;
+        }
+        
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 30px;
+            margin-bottom: 30px;
+        }
+        
+        .footer-column h3 {
+            font-size: 1.2rem;
+            margin-bottom: 20px;
+            position: relative;
+            padding-bottom: 10px;
+        }
+        
+        
+        .footer-column p, .footer-column a {
+            color: #bbb;
+            font-size: 0.9rem;
+            line-height: 1.8;
+            transition: color 0.3s ease;
+        }
+        
+        
+        .footer-column a {
+            display: block;
+            text-decoration: none;
+            margin-bottom: 8px;
+        }
+        
+        .footer-column a:hover {
+            color: var(--primary);
+            padding-left: 5px;
+        }
+        
+        .social-links {
+            display: flex;
+            margin-top: 20px;
+        }
+        
+        .social-links a {
+            width: 35px;
+            height: 35px;
+            background: rgba(255,255,255,0.1);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-right: 10px;
+            color: white;
+            transition: all 0.3s ease;
+        }
+        
+        .social-links a:hover {
+            background: var(--primary);
+            transform: translateY(-3px);
+            padding-left: 0;
+        }
+        
+        .copyright {
+            text-align: center;
+            padding-top: 20px;
+            border-top: 1px solid rgba(255,255,255,0.1);
+            font-size: 0.9rem;
+            color: #bbb;
+        }
+        
+        
+        @media (max-width: 768px) {
+            .journey-info {
+                flex-direction: column;
+                align-items: center;
+                text-align: center;
+            }
+            
+            .from, .to {
+                margin-bottom: 20px;
+            }
+            
+            .duration {
+                margin: 15px 0;
+                transform: rotate(90deg);
+            }
+            
+            .passenger-info {
+                flex-direction: column;
+                gap: 15px;
+            }
+            
+            .ticket-footer {
+                flex-direction: column;
+                gap: 20px;
+                text-align: center;
+            }
+            
+            .footer-content {
+                grid-template-columns: 1fr;
+            }
+        }
+    
